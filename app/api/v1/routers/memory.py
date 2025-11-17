@@ -1,5 +1,5 @@
 # app/api/v1/routers/memory.py
-from fastapi import APIRouter, HTTPException, status, Depends
+from fastapi import APIRouter, HTTPException, status, Depends, Query
 import logging
 from typing import List, Optional
 from app.models.memory import MemoryCreate, MemoryUpdate, MemoryResponse
@@ -21,7 +21,7 @@ logger = logging.getLogger(__name__)
     tags=["Memory"],
 )
 async def search_memory_file_endpoint(
-    filename: str, parent_directory: Optional[str] = None
+    filename: str, parent_directory: Optional[str] = Query(default=None)
 ):
     """
     Searches for and reads the content of a file within the base memory path or a specified parent directory.
