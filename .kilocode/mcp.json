@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "test-local-memory": {
+      "autoApprove": [
+        "list_top_directories",
+        "list_memories",
+        "read_memory"
+      ],
+      "disabled": false,
+      "timeout": 60,
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "http://localhost:8000/mcp",
+        "--allow-http",
+        "--header",
+        "Authorization:test"
+      ],
+      "disabledTools": [],
+      "alwaysAllow": [
+        "list_top_directories",
+        "read_memory"
+      ]
+    }
+  }
+}
