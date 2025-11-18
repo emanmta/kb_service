@@ -3,7 +3,7 @@ services:
   central-memory:
     build: .
     ports:
-      - "7310:8000"
+      - "7310:7310"
     volumes:
       - ./central-memory-data:/app/app/data
     env_file:

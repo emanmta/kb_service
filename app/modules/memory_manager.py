@@ -6,7 +6,7 @@ from typing import List, Optional
 
 logger = logging.getLogger(__name__)
 
-BASE_MEMORY_PATH = Path("app/data")
+BASE_MEMORY_PATH = Path("app/data/")
 
 
 async def create_memory_file(directory: str, filename: str, content: str) -> Path:

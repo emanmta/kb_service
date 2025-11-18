@@ -8,5 +8,5 @@ class Settings(BaseSettings):
 
     # Application settings
     APP_HOST: str = "0.0.0.0"
-    APP_PORT: int = 8000
+    APP_PORT: int = 7310
     API_KEY: Optional[str] = None

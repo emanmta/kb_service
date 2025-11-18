@@ -32,7 +32,7 @@ COPY . .
 RUN mkdir -p app/data
 
 # Expose the application port
-EXPOSE 8000
+EXPOSE 7310
 
 # Run the application
 CMD ["python", "manage.py"]

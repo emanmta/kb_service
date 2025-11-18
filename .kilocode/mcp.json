@@ -13,7 +13,7 @@
       "args": [
         "-y",
         "mcp-remote",
-        "http://localhost:8000/mcp",
+        "http://localhost:7310/mcp",
         "--allow-http",
         "--header",
         "Authorization:test"

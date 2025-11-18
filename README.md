@@ -90,7 +90,7 @@ Because the more we build with AI, the more we realize that **context is everyth
     ```bash
     python manage.py
     ```
-    The application will be accessible at `http://localhost:8000`.
+    The application will be accessible at `http://localhost:7310`.
 
 ### Docker Setup (Recommended)
 For a consistent development environment, use Docker Compose.
@@ -108,7 +108,7 @@ For a consistent development environment, use Docker Compose.
     ```bash
     docker-compose up
     ```
-    This will start the FastAPI application in a container. The application will be accessible at `http://localhost:8000`. Changes to the codebase will be reflected automatically due to volume mounting.
+    This will start the FastAPI application in a container. The application will be accessible at `http://localhost:7310`. Changes to the codebase will be reflected automatically due to volume mounting.
 
 ## API Endpoints
 
